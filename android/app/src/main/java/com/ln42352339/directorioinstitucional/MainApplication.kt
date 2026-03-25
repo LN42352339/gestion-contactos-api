@@ -1,4 +1,4 @@
-package com.directorio
+package com.ln42352339.directorioinstitucional
 
 import android.app.Application
 import com.facebook.react.PackageList

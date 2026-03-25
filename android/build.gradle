@@ -1,18 +1,18 @@
 buildscript {
     ext {
-        buildToolsVersion = "34.0.0"
-        minSdkVersion = 23
-        compileSdkVersion = 34
-        targetSdkVersion = 34
-        ndkVersion = "26.1.10909125"
-        kotlinVersion = "1.9.22"
-    }
+    buildToolsVersion = "35.0.0"
+    minSdkVersion = 23
+    compileSdkVersion = 35
+    targetSdkVersion = 35
+    ndkVersion = "27.2.12479018"
+    kotlinVersion = "1.9.22"
+}
     repositories {
         google()
         mavenCentral()
     }
     dependencies {
-    classpath("com.android.tools.build:gradle:8.1.1") // 🔄 Puedes fijar esta versión si quieres
+    classpath("com.android.tools.build:gradle:8.5.1") // 🔄 Puedes fijar esta versión si quieres
     classpath("com.facebook.react:react-native-gradle-plugin")
     classpath("org.jetbrains.kotlin:kotlin-gradle-plugin:1.9.22")
     classpath("com.google.gms:google-services:4.3.15") // ✅ Esta línea permite usar Firebase
